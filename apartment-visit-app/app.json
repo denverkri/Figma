@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "VisiteAppart",
+    "slug": "visite-appart",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#5C6BC0"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.visiteappart.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Prendre des photos des pièces de l'appartement lors de vos visites",
+        "NSMicrophoneUsageDescription": "Enregistrer des vidéos des pièces lors de vos visites",
+        "NSPhotoLibraryUsageDescription": "Accéder à vos photos pour les ajouter à une visite",
+        "NSPhotoLibraryAddUsageDescription": "Sauvegarder les photos de visite dans votre galerie"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#5C6BC0"
+      },
+      "package": "com.visiteappart.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Autoriser VisiteAppart à accéder à votre caméra pour photographier les pièces."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Autoriser VisiteAppart à accéder à vos photos.",
+          "savePhotosPermission": "Autoriser VisiteAppart à sauvegarder des photos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ]
+  }
+}

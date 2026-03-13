@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "create-design-system-rules": {
+      "source": "figma/mcp-server-guide",
+      "sourceType": "github",
+      "computedHash": "d6043b42474f54b855b0a0394032eb7443945adaa33893eac6d3968f94822d31"
+    }
+  }
+}

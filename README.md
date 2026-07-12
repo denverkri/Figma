@@ -1,5 +1,12 @@
 # Juisci Design System — Figma Component Creator
 
+> **Structure du dépôt** — ce dépôt regroupe plusieurs travaux :
+> - `figma-plugin/` — le plugin décrit ci-dessous (Design System Juisci)
+> - `.agents/skills/`, `.claude/` — skills Claude pour le design system
+> - `projects/` — projets indépendants (ex. `apartment-visit-app/`)
+>
+> La carte complète du dépôt et l'index des sessions sont dans [`CLAUDE.md`](./CLAUDE.md).
+
 ## Composant : Button
 
 Plugin Figma pour générer le component set **Button** complet dans le fichier
